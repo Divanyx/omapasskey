@@ -116,7 +116,7 @@ Release binaries are reproducible. For every tag, CI rebuilds them from source a
 
 ```bash
 gh attestation verify omapasskeyd-linux-amd64 --repo Divanyx/omapasskey
-./scripts/build-release.sh   # with Go 1.27.1: same SHA-256 sums
+./scripts/build-release.sh   # with Go 1.27.5: same SHA-256 sums
 ```
 
 ## Development

@@ -2,12 +2,12 @@ module github.com/Divanyx/omapasskey
 
 go 1.27
 
-toolchain go1.27.1
+toolchain go1.27.5
 
 require (
 	github.com/fxamacker/cbor/v2 v2.10.0
 	github.com/google/go-tpm v0.9.8
-	golang.org/x/sys v0.49.0
+	golang.org/x/sys v0.51.0
 )
 
 require (
